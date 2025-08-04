@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vismayah Certificate Download</title>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div id="galaxy-background">
+  <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+  <script src="galaxy.js"></script>
+  </div> <!-- Add this wrapper for galaxy.js -->
+
+  <header class="banner">
+    <img src="banner3.jpg" alt="Event Banner" />
+  </header>
+
+  <main>
+  <div class="form-container">
+    <h1>Certificate Portal</h1>
+    <input type="text" id="participantId" placeholder="Enter Your Name" />
+
+    <button onclick="downloadCertificate()">Generate Certificate</button>
+  </div>
+</main>
+<!-- Certificate Preview (Initially Hidden) -->
+<div id="previewPage" style="display: none;">
+  <canvas id="certificateCanvas" style="width: 100%; max-width: 1000px; display: block; margin: 2rem auto;"></canvas>
+  <button id="downloadBtn" style="display: block; margin: 1rem auto; padding: 12px 24px; font-size: 1rem; background: #ffc600; border: none; border-radius: 8px; cursor: pointer;">Download Certificate</button>
+</div>
+
+  <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</body>
+</html>
